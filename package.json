@@ -23,7 +23,7 @@
   "devDependencies": {
     "babel": "^6.5.2",
     "babel-core": "^6.20.0",
-    "babel-loader": "^6.2.9",
+    "babel-loader": "^10.0.0",
     "babel-plugin-add-module-exports": "^0.2.1",
     "babel-plugin-external-helpers": "^6.22.0",
     "babel-plugin-transform-class-properties": "^6.19.0",
@@ -46,20 +46,20 @@
     "rollup-plugin-node-builtins": "^2.1.2",
     "rollup-plugin-node-resolve": "^3.0.0",
     "rollup-plugin-replace": "^2.0.0",
-    "rollup-plugin-serve": "^0.4.2",
+    "rollup-plugin-serve": "^1.0.2",
     "rollup-watch": "^4.3.1",
     "serve-index": "^1.8.0",
-    "three": "^0.84.0",
-    "webpack": "^2.1.0-beta.28",
-    "webpack-dev-middleware": "^1.8.4",
+    "three": "^0.137.0",
+    "webpack": "^5.102.1",
+    "webpack-dev-middleware": "^5.3.4",
     "webworkify-webpack": "^2.0.1",
-    "worker-loader": "^0.7.1"
+    "worker-loader": "^3.0.8"
   },
   "dependencies": {
     "ammonext": "0.0.3",
     "rollup-plugin-bundle-worker": "^0.1.0",
     "rollup-plugin-ignore": "^1.0.3",
-    "three": "^0.84.0",
+    "three": "^0.137.0",
     "whs": "^2.0.0-beta.2"
   }
 }
